@@ -1,0 +1,9 @@
+ProductID,ProductName,Category,SubCategory,Brand
+P01,Smartphone X,Electronics,Mobile Phones,BrandA
+P02,Laptop Pro,Electronics,Computers,BrandB
+P03,Wireless Headset,Electronics,Accessories,BrandC
+P04,Water Bottle,Home & Kitchen,Kitchen,BrandD
+P05,4K TV,Electronics,TVs,BrandE
+P06,Coffee Mug,Home & Kitchen,Kitchen,BrandD
+P07,Notebook,Stationery,Office,BrandF
+P08,Bluetooth Speaker,Electronics,Audio,BrandG

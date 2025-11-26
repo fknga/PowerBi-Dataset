@@ -1,0 +1,21 @@
+CustomerID,CustomerName,Gender,Age,LoyaltyTier
+C01,Aman Kumar,Male,28,Silver
+C02,Priya Sharma,Female,24,Gold
+C03,Ravi Patel,Male,34,Gold
+C04,Sonal Verma,Female,30,Silver
+C05,Deepak Rao,Male,40,Platinum
+C06,Anita Singh,Female,27,Gold
+C07,Vikram Joshi,Male,22,Silver
+C08,Neha Gupta,Female,29,Gold
+C09,Sachin Mehta,Male,31,Silver
+C10,Kavya Reddy,Female,26,Gold
+C11,Rohit Kumar,Male,35,Silver
+C12,Meera Nair,Female,33,Gold
+C13,Harsh Vardhan,Male,38,Platinum
+C14,Divya Shetty,Female,25,Gold
+C15,Karan Tiwari,Male,23,Silver
+C16,Shreya Menon,Female,28,Gold
+C17,Ashok Jain,Male,42,Platinum
+C18,Leena Das,Female,32,Gold
+C19,Rajesh Pillai,Male,36,Silver
+C20,Pooja Chauhan,Female,27,Gold

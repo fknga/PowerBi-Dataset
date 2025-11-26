@@ -1,0 +1,5 @@
+StoreID,StoreName,City,Region,Channel
+S1,North Mall,Mumbai,West,Offline
+S2,City Plaza,Delhi,North,Offline
+S3,Metro Center,Bengaluru,South,Offline
+S4,Ocean View,Chennai,South,Online
